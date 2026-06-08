@@ -1,0 +1,12 @@
+import Link from 'next/link';
+
+export function Header(){return <>
+  <div className="topbar"><div>✉ chetan@carn.global &nbsp; | &nbsp; ☎ +91 97235 50599</div><div>Careers &nbsp; | &nbsp; News & Updates &nbsp; | &nbsp; Resources</div></div>
+  <nav className="nav"><Link href="/" className="logo">CARN<span>GLOBAL</span></Link><div className="menu"><Link href="/about">ABOUT US</Link><Link href="/capabilities">CAPABILITIES</Link><Link href="/products">PRODUCTS</Link><Link href="/compliance">COMPLIANCE</Link><Link href="/presence">OUR PRESENCE</Link><Link href="/contact">CONTACT</Link></div><Link className="btn" href="/rfq">REQUEST A QUOTATION</Link></nav>
+</>}
+
+export function TruckVisual(){return <div className="truck" aria-hidden="true"><svg viewBox="0 0 520 180" fill="none"><rect x="165" y="45" width="250" height="78" rx="8" fill="#0b2345" stroke="#6ea8ff"/><rect x="170" y="50" width="240" height="68" rx="5" fill="#112d55"/><text x="230" y="94" fill="white" fontSize="25" fontWeight="900">CARN</text><text x="230" y="119" fill="#c8102e" fontSize="22" fontWeight="900">GLOBAL</text><path d="M72 82h90v42H55V99c0-9 7-17 17-17Z" fill="#0b2345" stroke="#6ea8ff"/><path d="M82 88h42l17 18H82V88Z" fill="#84d7ff" opacity=".45"/><circle cx="116" cy="132" r="22" fill="#020b18" stroke="#dbe7ff" strokeWidth="5"/><circle cx="365" cy="132" r="22" fill="#020b18" stroke="#dbe7ff" strokeWidth="5"/><path d="M20 135h455" stroke="#c8102e" strokeWidth="3" strokeDasharray="12 12" opacity=".8"/></svg></div>}
+
+export function Footer(){return <><section className="footer-cta"><div><h2>Dependable Supply Chains for the World’s <span className="red">Most Important Missions.</span></h2><p style={{marginTop:20,color:'#dbe7ff',lineHeight:1.7}}>Talk to us about your next food supply, relief item procurement, institutional pack program or tender requirement.</p></div><div className="contact-box"><h3>Reach Us</h3><p><b>Email:</b> chetan@carn.global</p><p><b>India:</b> +91 97235 50599</p><p><b>UAE:</b> +971 52 169 3124</p><Link className="btn" href="/rfq" style={{marginTop:15}}>REQUEST A QUOTATION</Link></div></section><footer><div>© 2026 Carn Global Trade Pvt. Ltd.</div><div>Global Food & Relief Supply</div></footer></>}
+
+export function PageHero({eyebrow,title,children}){return <section className="page-hero"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p className="lead" style={{color:'#dbe7ff'}}>{children}</p></section>}
